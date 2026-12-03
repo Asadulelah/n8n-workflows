@@ -36,4 +36,4 @@ Each workflow has a full walkthrough in [`docs/`](./docs).
 
 ## Built by
 
-[**Asadulelah**](https://github.com/Asadulelah) — frameworks for AI-native operations. More repos + the full portfolio at [asad-portfolio-lake.vercel.app](https://asad-portfolio-lake.vercel.app).
+Built by [Asadulelah](https://asadulelah.com). I build custom software and AI systems for businesses. More open source: [asadulelah.com/lab](https://asadulelah.com/lab).
